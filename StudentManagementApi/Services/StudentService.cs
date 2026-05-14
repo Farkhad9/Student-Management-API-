@@ -23,8 +23,6 @@ namespace StudentManagementApi.Services
             context.Students.Remove(student);
             await context.SaveChangesAsync();
             return true;
-
-
         }
 
         public async Task<IEnumerable<StudentGetDto>> GetAllStudentsAsync(string? search, int page, int pageSize)
@@ -51,13 +49,22 @@ namespace StudentManagementApi.Services
             return mapper.Map<StudentGetDto>(student);
         }
 
-        public async Task<StudentGetDto> UpdateStudentAsync(StudentUpdateDto studentDto)
+        public async Task<StudentGetDto> UpdateStudentAsync(int id, StudentUpdateDto studentDto)
         {
-            var existingStudent = await context.Students.FindAsync(studentDto.Id);
+            var existingStudent = await context.Students.FindAsync(id);
             if (existingStudent == null) return null;
+
+            var groupExists = await context.Groups.AnyAsync(g => g.Id == studentDto.GroupId);
+            if (!groupExists) return null;
+
             mapper.Map(studentDto, existingStudent);
             await context.SaveChangesAsync();
-            return mapper.Map<StudentGetDto>(existingStudent);
+
+            var studentWithGroup = await context.Students
+                .Include(s => s.Group)
+                .FirstOrDefaultAsync(s => s.Id == id);
+
+            return mapper.Map<StudentGetDto>(studentWithGroup);
         }
     }
 }

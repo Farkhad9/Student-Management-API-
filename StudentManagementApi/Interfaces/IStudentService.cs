@@ -8,7 +8,7 @@ namespace StudentManagementApi.Interfaces
         Task<IEnumerable<StudentGetDto>> GetAllStudentsAsync(string? search, int page, int pageSize);
         Task<StudentGetDto> GetByIdAsync(int id);
         Task<StudentGetDto> CreateStudentAsync(StudentCreateDto student);
-        Task<StudentGetDto> UpdateStudentAsync(StudentUpdateDto student);
+        Task<StudentGetDto> UpdateStudentAsync(int id, StudentUpdateDto studentDto);
         Task<bool> DeleteStudentAsync(int id);
     }
 }

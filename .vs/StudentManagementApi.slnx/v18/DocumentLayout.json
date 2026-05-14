@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\StudentManagementApi\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\studentdtos\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\studentdtos\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\validators\\studentvalidators\\studentupdatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\validators\\studentvalidators\\studentupdatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\studentdtos\\studentgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\studentdtos\\studentgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,16 +23,40 @@
       "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\studentdtos\\studentgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\studentdtos\\studentgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\groupdtos\\groupgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\groupdtos\\groupgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\groupdtos\\groupupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\groupdtos\\groupupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\groupdtos\\groupcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\groupdtos\\groupcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\services\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\services\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\dtos\\studentdtos\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\dtos\\studentdtos\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\profiles\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\profiles\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|solutionrelative:studentmanagementapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementApi\\StudentManagementApi.csproj|c:\\users\\user\\desktop\\studentmanagementapi\\studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,45 +70,123 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IStudentService.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Interfaces\\IStudentService.cs",
-              "RelativeDocumentMoniker": "StudentManagementApi\\Interfaces\\IStudentService.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Interfaces\\IStudentService.cs",
-              "RelativeToolTip": "StudentManagementApi\\Interfaces\\IStudentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Title": "StudentUpdateDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\Validators\\StudentValidators\\StudentUpdateDtoValidator.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\Validators\\StudentValidators\\StudentUpdateDtoValidator.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\Validators\\StudentValidators\\StudentUpdateDtoValidator.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\Validators\\StudentValidators\\StudentUpdateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T14:54:04.599Z",
+              "WhenOpened": "2026-05-14T20:15:45.271Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "StudentGetDto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
-              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
-              "RelativeToolTip": "StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "StudentUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentUpdateDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\StudentDtos\\StudentUpdateDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentUpdateDto.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\StudentDtos\\StudentUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T14:43:33.575Z",
+              "WhenOpened": "2026-05-14T20:15:22.6Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MapperProfile.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Profiles\\MapperProfile.cs",
-              "RelativeDocumentMoniker": "StudentManagementApi\\Profiles\\MapperProfile.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Profiles\\MapperProfile.cs",
-              "RelativeToolTip": "StudentManagementApi\\Profiles\\MapperProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "GroupUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\GroupDtos\\GroupUpdateDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\GroupDtos\\GroupUpdateDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\GroupDtos\\GroupUpdateDto.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\GroupDtos\\GroupUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T14:40:53.941Z",
+              "WhenOpened": "2026-05-14T19:58:36.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GroupCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\GroupDtos\\GroupCreateDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\GroupDtos\\GroupCreateDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\GroupDtos\\GroupCreateDto.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\GroupDtos\\GroupCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:43:07.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GroupGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\GroupDtos\\GroupGetDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\GroupDtos\\GroupGetDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\GroupDtos\\GroupGetDto.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\GroupDtos\\GroupGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:34:44.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GroupController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Controllers\\GroupController.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Controllers\\GroupController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Controllers\\GroupController.cs",
+              "RelativeToolTip": "StudentManagementApi\\Controllers\\GroupController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:27:31.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentCreateDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\StudentDtos\\StudentCreateDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentCreateDto.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\StudentDtos\\StudentCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:21:34.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GroupService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Services\\GroupService.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Services\\GroupService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Services\\GroupService.cs",
+              "RelativeToolTip": "StudentManagementApi\\Services\\GroupService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:15:44.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Interfaces\\IGroupService.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Interfaces\\IGroupService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Interfaces\\IGroupService.cs",
+              "RelativeToolTip": "StudentManagementApi\\Interfaces\\IGroupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:14:35.62Z",
               "EditorCaption": ""
             },
             {
@@ -97,7 +211,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "StudentManagementApi\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:54:04.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
+              "RelativeToolTip": "StudentManagementApi\\Dtos\\StudentDtos\\StudentGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:43:33.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Profiles\\MapperProfile.cs",
+              "RelativeDocumentMoniker": "StudentManagementApi\\Profiles\\MapperProfile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Profiles\\MapperProfile.cs",
+              "RelativeToolTip": "StudentManagementApi\\Profiles\\MapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:40:53.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Program.cs",
               "RelativeDocumentMoniker": "StudentManagementApi\\Program.cs",
@@ -105,31 +258,30 @@
               "RelativeToolTip": "StudentManagementApi\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T14:25:24.976Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-14T14:25:24.976Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "StudentService.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Services\\StudentService.cs",
               "RelativeDocumentMoniker": "StudentManagementApi\\Services\\StudentService.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Services\\StudentService.cs",
               "RelativeToolTip": "StudentManagementApi\\Services\\StudentService.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDwAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-14T14:17:48.635Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "StudentController.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "StudentManagementApi\\Controllers\\StudentController.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\StudentManagementApi\\StudentManagementApi\\Controllers\\StudentController.cs",
               "RelativeToolTip": "StudentManagementApi\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-14T14:17:46.188Z",
               "EditorCaption": ""

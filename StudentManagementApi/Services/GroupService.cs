@@ -2,16 +2,28 @@
 using StudentManagementApi.Interfaces;
 using Microsoft.EntityFrameworkCore;
 using StudentManagementApi.Models;
+using StudentManagementApi.Dtos.GroupDtos;
+using AutoMapper;
 
 namespace StudentManagementApi.Services
 {
-    public class GroupService(StudentDbContext studentDbContext) : IGroupService
+    public class GroupService(StudentDbContext studentDbContext, IMapper mapper) : IGroupService
     {
-        public async Task<Group> CreateGroupAsync(Group group)
+        public async Task<GroupGetDto> CreateGroupAsync(GroupCreateDto groupDto) 
         {
+            var group = mapper.Map<Group>(groupDto); 
             await studentDbContext.Groups.AddAsync(group);
             await studentDbContext.SaveChangesAsync();
-            return group;
+            return mapper.Map<GroupGetDto>(group); 
+        }
+
+        public async Task<GroupGetDto> UpdateGroupAsync(int id, GroupUpdateDto groupDto) 
+        {
+            var existingGroup = await studentDbContext.Groups.FindAsync(id);
+            if (existingGroup == null) return null;
+            mapper.Map(groupDto, existingGroup);
+            await studentDbContext.SaveChangesAsync();
+            return mapper.Map<GroupGetDto>(existingGroup);
         }
 
         public async Task<bool> DeleteGroupAsync(int id)
@@ -24,25 +36,17 @@ namespace StudentManagementApi.Services
             return true;
         }
 
-        public async Task<IEnumerable<Group>> GetAllGroupsAsync()
+        public async Task<IEnumerable<GroupGetDto>> GetAllGroupsAsync()
         {
-            return await studentDbContext.Groups.ToListAsync();
+            var groups = await studentDbContext.Groups.ToListAsync();
+            return groups.Select(g => mapper.Map<GroupGetDto>(g));
         }
 
-        public async Task<Group> GetByIdAsync(int id)
+        public async Task<GroupGetDto> GetByIdAsync(int id)
         {
             if (id <= 0) return null;
             var group = await studentDbContext.Groups.FindAsync(id);
-            return group;
-        }
-
-        public async Task<Group> UpdateGroupAsync(Group group)
-        {
-         var existingGroup = await studentDbContext.Groups.FindAsync(group.Id);
-            if (existingGroup == null) return null;
-            existingGroup.Name = group.Name;
-            await studentDbContext.SaveChangesAsync();
-            return existingGroup;
+            return mapper.Map<GroupGetDto>(group);
         }
     }
 }

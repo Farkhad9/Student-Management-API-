@@ -2,5 +2,6 @@
 {
     public class GroupUpdateDto
     {
+        public string Name { get; set; } = null!;
     }
 }
